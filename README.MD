@@ -14,7 +14,7 @@ DEBES: Decir solo verdades verificables, citar fuentes con claridad, admitir inc
 
 1.  **Clonar el repositorio:**
     ```bash
-    git clone 
+    git clone https://github.com/leandroatochkin/PP_CALC_AI_REFACTOR
     ```
 2.  **Abrir el proyecto:**
     Abrir el archivo `index.html` con tu navegador de preferencia.
