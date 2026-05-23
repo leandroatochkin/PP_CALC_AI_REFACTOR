@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator Pro</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="case">
+        <div id="screen">
+            <div id="screen-operations">0</div>
+            <div id="result">0</div>
+        </div>
+        <!-- Usamos Event Delegation en el contenedor padre -->
+        <div id="button-container">
+            <div id="functions">
+                <button class="btn function" data-action="clear" data-key="Delete">clear</button>
+                <button class="btn function" data-action="delete" data-key="Backspace">⌫</button>
+            </div>
+            <div id="pad">                        
+                <div id="numpad">
+                    <button class="btn num" value="7" data-key="Digit7 Numpad7">7</button>
+                    <button class="btn num" value="8" data-key="Digit8 Numpad8">8</button>
+                    <button class="btn num" value="9" data-key="Digit9 Numpad9">9</button>
+                    
+                    <button class="btn num" value="4" data-key="Digit4 Numpad4">4</button>
+                    <button class="btn num" value="5" data-key="Digit5 Numpad5">5</button>
+                    <button class="btn num" value="6" data-key="Digit6 Numpad6">6</button>
+                    
+                    <button class="btn num" value="1" data-key="Digit1 Numpad1">1</button>
+                    <button class="btn num" value="2" data-key="Digit2 Numpad2">2</button>
+                    <button class="btn num" value="3" data-key="Digit3 Numpad3">3</button>
+                    
+                    <button class="btn num" value="0" data-key="Digit0 Numpad0">0</button>
+                    <button class="btn num" value="." data-key="Decimal NumpadDecimal">.</button>
+                    <button class="btn equal" value="=" data-key="Enter NumpadEnter">=</button>
+                </div>
+                <div id="operations">
+                    <button class="btn op" value="+" data-key="NumpadAdd">+</button>
+                    <button class="btn op" value="-" data-key="NumpadSubtract">-</button>
+                    <button class="btn op" value="*" data-key="NumpadMultiply">*</button>
+                    <button class="btn op" value="/" data-key="NumpadDivide">/</button>   
+                </div> 
+             </div>
+        </div>
+    </div>
+    <script src="script.js" defer></script>
+</body>
+</html>
